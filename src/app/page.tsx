@@ -31,19 +31,33 @@ export default async function Home() {
   const wa = generalWhatsappLink();
   return (
     <>
-      <section className="hero">
-        <div className="wrap hero-grid">
-          <div>
-            <h1>Cab service in Himachal Pradesh</h1>
-            <p className="lead">Local, outstation, one-way, round-trip and airport rides from {site.locality}. Book online in a few minutes.</p>
-            <div className="row">
-              <Link className="btn btn-primary" href="/booking">Book a cab</Link>
-              <a className="btn btn-outline" style={{ color: "#fff", borderColor: "#fff" }} href={`tel:${site.phones[0]}`}>Call {formatPhone(site.phones[0])}</a>
-            </div>
-          </div>
-          <QuickBook />
-        </div>
-      </section>
+     <section className="hero">
+  <div className="wrap hero-grid">
+    <div>
+      <p
+        style={{
+          display: "inline-block",
+          marginBottom: "0.6rem",
+          padding: "0.25rem 0.7rem",
+          borderRadius: "999px",
+          backgroundColor: "rgba(255, 255, 255, 0.14)",
+          color: "#fff",
+          fontSize: "0.85rem",
+          fontWeight: 500,
+        }}
+      >
+        Admin: Rishu • Contact for bookings
+      </p>
+      <h1>Cab service in Himachal Pradesh</h1>
+      <p className="lead">Local, outstation, one-way, round-trip and airport rides from {site.locality}. Book online in a few minutes.</p>
+      <div className="row">
+        <Link className="btn btn-primary" href="/booking">Book a cab</Link>
+        <a className="btn btn-outline" style={{ color: "#fff", borderColor: "#fff" }} href={`tel:${site.phones[0]}`}>Call {formatPhone(site.phones[0])}</a>
+      </div>
+    </div>
+    <QuickBook />
+  </div>
+</section>
 
       <section className="section">
         <div className="wrap">
