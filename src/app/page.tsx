@@ -31,7 +31,7 @@ export default async function Home() {
   const wa = generalWhatsappLink();
   return (
     <>
-     <section className="hero">
+  <section className="hero">
   <div className="wrap hero-grid">
     <div>
       <p
@@ -53,6 +53,7 @@ export default async function Home() {
       <div className="row">
         <Link className="btn btn-primary" href="/booking">Book a cab</Link>
         <a className="btn btn-outline" style={{ color: "#fff", borderColor: "#fff" }} href={`tel:${site.phones[0]}`}>Call {formatPhone(site.phones[0])}</a>
+        <a className="btn btn-outline" style={{ color: "#fff", borderColor: "#fff" }} href="tel:+918628825980">Call +91 86288 25980</a>
       </div>
     </div>
     <QuickBook />
